@@ -1,7 +1,7 @@
 {
     "source": "propertyco.es/agencias",
     "developer": "PROPERTY Y CONSULTING OFFICE",
-    "generated_at": "2026-12-02T06:16:16+00:00",
+    "generated_at": "2026-12-03T06:16:04+00:00",
     "target_artifact": "https://claude.ai/code/artifact/dfa8038d-cd21-4b17-8a76-f175ce0a1623",
     "target_collection": "products",
     "products": [
@@ -18,7 +18,7 @@
                 "price": 319900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 3 unidades — precios desde 319900.00€ hasta 359900.00€. Dormitorios: 3-4. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 3 unidades — precios desde 319900.00€ hasta 359900.00€. Dormitorios: 3-4. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1793783366_N.5.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -53,204 +53,84 @@
                 "media": {
                     "fotos": [
                         {
-                            "label": "5.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/5_1793784385_BIWybK.jpg"
+                            "label": "Fachada mediterránea contemporánea en Alcudia.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/fachada-mediterranea-contemporanea-en-alcudia_1796212478_QvqNvL.png"
                         },
                         {
-                            "label": "9.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/9_1793784384_UbYKZq.jpg"
+                            "label": "Cocina minimalista con comedor luminoso.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/cocina-minimalista-con-comedor-luminoso_1796213803_apGwaZ.png"
                         },
                         {
-                            "label": "6.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/6_1793784385_WstqJK.jpg"
+                            "label": "Baño minimalista con espejo iluminado en perspectiva.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/bano-minimalista-con-espejo-iluminado-en-perspectiva_1796213825_mS41Js.png"
                         },
                         {
-                            "label": "7.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/7_1793784386_ieMqwZ.jpg"
+                            "label": "salon_vivienda_1.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/salon-vivienda-1_1796212473_fghmtO.png"
                         },
                         {
-                            "label": "8.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/8_1793784386_CJq5jd.jpg"
+                            "label": "salon_vivienda_2.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/salon-vivienda-2_1796212474_7bRoEM.png"
                         },
                         {
-                            "label": "4.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/4_1793784386_iEqGtc.jpg"
+                            "label": "salon_vivienda_3.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/salon-vivienda-3_1796212474_2X4KfO.png"
                         },
                         {
-                            "label": "40.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/40_1793784387_cA7DoU.jpg"
+                            "label": "Baño minimalista en tonos cálidos.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/bano-minimalista-en-tonos-calidos_1796212475_Jaq6UW.png"
                         },
                         {
-                            "label": "41.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/41_1793784387_XuqkVk.jpg"
+                            "label": "Cocina exterior moderna con plantas y limones.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/cocina-exterior-moderna-con-plantas-y-limones_1796212475_WzWp2Z.png"
                         },
                         {
-                            "label": "42.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/42_1793784387_IavJa7.jpg"
+                            "label": "cocina_vivienda_1.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/cocina-vivienda-1_1796212476_AjsSNy.png"
                         },
                         {
-                            "label": "36.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/36_1793784388_XpT5Dp.jpg"
+                            "label": "cocina_vivienda_2.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/cocina-vivienda-2_1796212476_5ysh67.png"
                         },
                         {
-                            "label": "37.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/37_1793784388_4rrnYW.jpg"
+                            "label": "dormitorio_vivienda_1.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/dormitorio-vivienda-1_1796212476_1jP2LT.png"
                         },
                         {
-                            "label": "38.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/38_1793784388_8DXWAU.jpg"
+                            "label": "Dormitorio_vivienda_2.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/dormitorio-vivienda-2_1796212477_2IbAiR.png"
                         },
                         {
-                            "label": "39.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/39_1793784389_sfgPnm.jpg"
+                            "label": "Dormitorio_vivienda_3.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/dormitorio-vivienda-3_1796212477_0ldtJr.png"
                         },
                         {
-                            "label": "33.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/33_1793784389_wuOuWC.jpg"
-                        },
-                        {
-                            "label": "34.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/34_1793784390_VP7bNG.jpg"
-                        },
-                        {
-                            "label": "35.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/35_1793784390_Ucmt27.jpg"
-                        },
-                        {
-                            "label": "3.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/3_1793784390_FpI2qw.jpg"
-                        },
-                        {
-                            "label": "30.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/30_1793784391_q0aNo4.jpg"
-                        },
-                        {
-                            "label": "31.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/31_1793784391_1N2POy.jpg"
-                        },
-                        {
-                            "label": "32.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/32_1793784391_sA6CqY.jpg"
-                        },
-                        {
-                            "label": "25.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/25_1793784392_WrNRGO.jpg"
-                        },
-                        {
-                            "label": "26.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/26_1793784392_IBCbmb.jpg"
-                        },
-                        {
-                            "label": "28.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/28_1793784392_DsZsE6.jpg"
-                        },
-                        {
-                            "label": "29.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/29_1793784393_oJTked.jpg"
-                        },
-                        {
-                            "label": "21.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/21_1793784393_xN1iew.jpg"
-                        },
-                        {
-                            "label": "22.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/22_1793784393_dEbzcM.jpg"
-                        },
-                        {
-                            "label": "23.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/23_1793784394_tH0GG5.jpg"
-                        },
-                        {
-                            "label": "24.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/24_1793784394_ZOgctT.jpg"
-                        },
-                        {
-                            "label": "2.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/2_1793784394_uglBr4.jpg"
-                        },
-                        {
-                            "label": "18.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/18_1793784395_ctc9N4.jpg"
-                        },
-                        {
-                            "label": "19.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/19_1793784395_u5eEq3.jpg"
-                        },
-                        {
-                            "label": "20.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/20_1793784396_AvVArV.jpg"
-                        },
-                        {
-                            "label": "14.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/14_1793784396_ajYTbI.jpg"
-                        },
-                        {
-                            "label": "15.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/15_1793784396_zeQVvA.jpg"
-                        },
-                        {
-                            "label": "16.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/16_1793784397_2hNn1V.jpg"
-                        },
-                        {
-                            "label": "17.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/17_1793784397_hGtq9C.jpg"
-                        },
-                        {
-                            "label": "11.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/11_1793784397_kxNBux.jpg"
-                        },
-                        {
-                            "label": "12.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/12_1793784398_mW9hw4.jpg"
-                        },
-                        {
-                            "label": "13.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/13_1793784398_CaBEda.jpg"
-                        },
-                        {
-                            "label": "1.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/1_1793784398_fPPtuP.jpg"
-                        },
-                        {
-                            "label": "10.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/10_1793784399_NCsxXZ.jpg"
+                            "label": "exterior_segunda_pagina.png",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/foto/exterior-segunda-pagina_1796212478_GDclvx.png"
                         }
                     ],
                     "planos": [
                         {
-                            "label": "Vivienda 1.jpg",
-                            "url": "https://api.propertyco.es/api/storage/plano-medidas/2290?v=57c3da70f9"
+                            "label": "plano_vivienda_3.png",
+                            "url": "https://api.propertyco.es/api/storage/plano-medidas/3486?v=4ca5b36220"
                         },
                         {
-                            "label": "Vivienda 2.jpg",
-                            "url": "https://api.propertyco.es/api/storage/plano-medidas/3277?v=4e818fd052"
+                            "label": "plano_vivienda_1.png",
+                            "url": "https://api.propertyco.es/api/storage/plano-medidas/3487?v=d52f77f05d"
                         },
                         {
-                            "label": "Vivienda 3.jpg",
-                            "url": "https://api.propertyco.es/api/storage/plano-medidas/3278?v=00d2d6df9a"
+                            "label": "plano_vivienda_2.png",
+                            "url": "https://api.propertyco.es/api/storage/plano-medidas/3488?v=a8e527a427"
                         }
                     ],
-                    "renders": [
-                        {
-                            "label": "37.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/render/37_1796148307_MgJxMO.jpg"
-                        },
-                        {
-                            "label": "1 (1).jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/render/1-1_1796148325_NPRiBx.jpg"
-                        },
-                        {
-                            "label": "17.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/render/17_1796148345_BnaKQt.jpg"
-                        },
-                        {
-                            "label": "13 (1).jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/render/13-1_1796148517_BPZm7M.jpg"
-                        }
-                    ],
+                    "renders": [],
                     "video": [],
-                    "dossier": [],
+                    "dossier": [
+                        {
+                            "label": "Dosier La Cañada.pdf",
+                            "url": "https://api.propertyco.es/api/storage/r2/promociones/120/dossier/dosier-la-canada_1796207130_E10VII.pdf"
+                        }
+                    ],
                     "permisos": [],
                     "calidades": [
                         {
@@ -263,7 +143,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:05+00:00"
+                "updatedAt": "2026-12-03T06:15:04+00:00"
             }
         },
         {
@@ -279,7 +159,7 @@
                 "price": 314900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 5 unidades — precios desde 314900.00€ hasta 314900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 5 unidades — precios desde 314900.00€ hasta 314900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1781084912_Captura%20de%20pantalla%202026-06-10%20114801.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -424,7 +304,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:07+00:00"
+                "updatedAt": "2026-12-03T06:15:06+00:00"
             }
         },
         {
@@ -440,7 +320,7 @@
                 "price": 339900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 8 unidades — precios desde 339900.00€ hasta 362900.00€. Dormitorios: 2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 8 unidades — precios desde 339900.00€ hasta 362900.00€. Dormitorios: 2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1793101093_Exterior.jpeg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -601,7 +481,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:08+00:00"
+                "updatedAt": "2026-12-03T06:15:07+00:00"
             }
         },
         {
@@ -617,7 +497,7 @@
                 "price": 179000,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 2 unidades — precios desde 179000.00€ hasta 239000.00€. Dormitorios: 1-2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 2 unidades — precios desde 179000.00€ hasta 239000.00€. Dormitorios: 1-2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1794401473_Altoal%20Beach%202%20fachada.jpeg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -741,7 +621,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:10+00:00"
+                "updatedAt": "2026-12-03T06:15:09+00:00"
             }
         },
         {
@@ -757,7 +637,7 @@
                 "price": 295900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 2 unidades — precios desde 295900.00€ hasta 295900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 2 unidades — precios desde 295900.00€ hasta 295900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1792568499_1.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -846,7 +726,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:12+00:00"
+                "updatedAt": "2026-12-03T06:15:11+00:00"
             }
         },
         {
@@ -862,7 +742,7 @@
                 "price": 409900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 1 unidades — precios desde 409900.00€ hasta 409900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 1 unidades — precios desde 409900.00€ hasta 409900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1792402391_resi%20Bruselas.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -995,7 +875,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:14+00:00"
+                "updatedAt": "2026-12-03T06:15:12+00:00"
             }
         },
         {
@@ -1011,7 +891,7 @@
                 "price": 180000,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 89 unidades — precios desde 180000.00€ hasta 500000.00€. Dormitorios: 1-2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 89 unidades — precios desde 180000.00€ hasta 500000.00€. Dormitorios: 1-2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1784013096_A%C3%A9rea%20desde%20el%20mar%20-%205K.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -2288,7 +2168,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:16+00:00"
+                "updatedAt": "2026-12-03T06:15:15+00:00"
             }
         },
         {
@@ -2304,7 +2184,7 @@
                 "price": 379000,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 7 unidades — precios desde 379000.00€ hasta 420000.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://propertyco.es/preview/hYCrzsZB",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 7 unidades — precios desde 379000.00€ hasta 420000.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://propertyco.es/preview/hYCrzsZB",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1785229443_1.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -2481,7 +2361,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:18+00:00"
+                "updatedAt": "2026-12-03T06:15:17+00:00"
             }
         },
         {
@@ -2497,7 +2377,7 @@
                 "price": 268900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 8 unidades — precios desde 268900.00€ hasta 282900.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 8 unidades — precios desde 268900.00€ hasta 282900.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1785145112_3%20copy.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -2677,7 +2557,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:19+00:00"
+                "updatedAt": "2026-12-03T06:15:19+00:00"
             }
         },
         {
@@ -2693,7 +2573,7 @@
                 "price": 274900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 8 unidades — precios desde 274900.00€ hasta 329900.00€. Dormitorios: 2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 8 unidades — precios desde 274900.00€ hasta 329900.00€. Dormitorios: 2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1781094540_1.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -2926,7 +2806,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:21+00:00"
+                "updatedAt": "2026-12-03T06:15:20+00:00"
             }
         },
         {
@@ -2942,7 +2822,7 @@
                 "price": 282400,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 3 unidades — precios desde 282400.00€ hasta 287400.00€. Dormitorios: 2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 3 unidades — precios desde 282400.00€ hasta 287400.00€. Dormitorios: 2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1780912826_Captura%20de%20pantalla%202026-06-08%20115952.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -3086,7 +2966,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:23+00:00"
+                "updatedAt": "2026-12-03T06:15:22+00:00"
             }
         },
         {
@@ -3102,7 +2982,7 @@
                 "price": 376500,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 1 unidades — precios desde 376500.00€ hasta 376500.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 1 unidades — precios desde 376500.00€ hasta 376500.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1778155045_3.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -3178,7 +3058,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:24+00:00"
+                "updatedAt": "2026-12-03T06:15:24+00:00"
             }
         },
         {
@@ -3194,7 +3074,7 @@
                 "price": 595000,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 3 unidades — precios desde 595000.00€ hasta 652000.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 3 unidades — precios desde 595000.00€ hasta 652000.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1776431563_Captura%20de%20pantalla%202026-04-17%20151026.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -3347,7 +3227,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:26+00:00"
+                "updatedAt": "2026-12-03T06:15:25+00:00"
             }
         },
         {
@@ -3363,7 +3243,7 @@
                 "price": 151900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 15 unidades — precios desde 151900.00€ hasta 248900.00€. Dormitorios: 1-2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 15 unidades — precios desde 151900.00€ hasta 248900.00€. Dormitorios: 1-2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1776932862_Captura%20de%20pantalla%202026-04-23%20102709.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -3880,7 +3760,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:28+00:00"
+                "updatedAt": "2026-12-03T06:15:27+00:00"
             }
         },
         {
@@ -3896,7 +3776,7 @@
                 "price": 231900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 8 unidades — precios desde 231900.00€ hasta 249900.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 8 unidades — precios desde 231900.00€ hasta 249900.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1776600586_VILLAGE.PNG",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -4117,7 +3997,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:30+00:00"
+                "updatedAt": "2026-12-03T06:15:29+00:00"
             }
         },
         {
@@ -4133,7 +4013,7 @@
                 "price": 289900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 1 unidades — precios desde 289900.00€ hasta 289900.00€. Dormitorios: 2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 1 unidades — precios desde 289900.00€ hasta 289900.00€. Dormitorios: 2. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1776346274_Captura%20de%20pantalla%202026-04-16%20153055.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -4265,8 +4145,8 @@
                         "type": "Villas",
                         "floor": "",
                         "beds": 2,
-                        "price": 304900,
-                        "status": "vendida"
+                        "price": 309900,
+                        "status": "bloqueada"
                     }
                 ],
                 "media": {
@@ -4370,7 +4250,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:31+00:00"
+                "updatedAt": "2026-12-03T06:15:30+00:00"
             }
         },
         {
@@ -4386,7 +4266,7 @@
                 "price": 278900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 14 unidades — precios desde 278900.00€ hasta 399900.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 14 unidades — precios desde 278900.00€ hasta 399900.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1774025386_Torre.PNG",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -4895,7 +4775,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:33+00:00"
+                "updatedAt": "2026-12-03T06:15:32+00:00"
             }
         },
         {
@@ -4911,7 +4791,7 @@
                 "price": 319900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 5 unidades — precios desde 319900.00€ hasta 344900.00€. Dormitorios: 2. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/w3y535hroy7wqwox24scq/AFSycVT7KmI5VnKcI3P6IGY?rlkey=quz3nhawgweutll1zsf3ki0zg&st=wgl6ybnv&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 5 unidades — precios desde 319900.00€ hasta 344900.00€. Dormitorios: 2. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/w3y535hroy7wqwox24scq/AFSycVT7KmI5VnKcI3P6IGY?rlkey=quz3nhawgweutll1zsf3ki0zg&st=wgl6ybnv&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1773218440_Captura%20de%20pantalla%202026-03-11%20093400.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -5048,7 +4928,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:35+00:00"
+                "updatedAt": "2026-12-03T06:15:34+00:00"
             }
         },
         {
@@ -5064,7 +4944,7 @@
                 "price": 229900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 28 unidades — precios desde 229900.00€ hasta 309400.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/mxx0iznwgyk269thsahsn/AABIKID7gdsY4XYx3O5kEvU?rlkey=fqslanzyshvzrptnj5bk13tma&st=ttrqr78r&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 28 unidades — precios desde 229900.00€ hasta 309400.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/mxx0iznwgyk269thsahsn/AABIKID7gdsY4XYx3O5kEvU?rlkey=fqslanzyshvzrptnj5bk13tma&st=ttrqr78r&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/logo_1759674400.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -5625,7 +5505,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:38+00:00"
+                "updatedAt": "2026-12-03T06:15:36+00:00"
             }
         },
         {
@@ -5641,7 +5521,7 @@
                 "price": 275900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 11 unidades — precios desde 275900.00€ hasta 328900.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 11 unidades — precios desde 275900.00€ hasta 328900.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/Ym05UoSmeZ8ZPIBIHErJCcXVjoSXi2aiLc30qaTF.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -6031,7 +5911,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:39+00:00"
+                "updatedAt": "2026-12-03T06:15:38+00:00"
             }
         },
         {
@@ -6047,7 +5927,7 @@
                 "price": 291500,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 12 unidades — precios desde 291500.00€ hasta 393500.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/9c554e8z27o3uqgat5yft/AHoo_7bbqFdeXAkt8NK7glU?rlkey=8mnw5pnxkzgc8tir663a7rytt&st=37zgjmao&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 12 unidades — precios desde 291500.00€ hasta 393500.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/9c554e8z27o3uqgat5yft/AHoo_7bbqFdeXAkt8NK7glU?rlkey=8mnw5pnxkzgc8tir663a7rytt&st=37zgjmao&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/xMyrEmWaT8OklhTmixdm6507MDcDbtk4RjKjwFuy.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -6324,7 +6204,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:42+00:00"
+                "updatedAt": "2026-12-03T06:15:39+00:00"
             }
         },
         {
@@ -6340,7 +6220,7 @@
                 "price": 259900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 4 unidades — precios desde 259900.00€ hasta 269900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/rqwo12pi2wpergcqrum5s/AJxN2bOQ_9HUIroVXCUi1wU?rlkey=26c8rwqaksrxphboej1g2two7&st=epx3e0s0&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 4 unidades — precios desde 259900.00€ hasta 269900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/rqwo12pi2wpergcqrum5s/AJxN2bOQ_9HUIroVXCUi1wU?rlkey=26c8rwqaksrxphboej1g2two7&st=epx3e0s0&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/gPTcBVDZUuvKDVrwCU0pCTHMDTc6OXgKrP6fHEdN.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -6481,7 +6361,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:44+00:00"
+                "updatedAt": "2026-12-03T06:15:41+00:00"
             }
         },
         {
@@ -6497,7 +6377,7 @@
                 "price": 359900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 2 unidades — precios desde 359900.00€ hasta 464900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/iekdm0i5447jhy9w7u7xg/AFBpzgXwffp8mQmyNIe0_8o?rlkey=ecvxladly9xxlrprvmsjo7135&st=v19n99pf&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 2 unidades — precios desde 359900.00€ hasta 464900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/iekdm0i5447jhy9w7u7xg/AFBpzgXwffp8mQmyNIe0_8o?rlkey=ecvxladly9xxlrprvmsjo7135&st=v19n99pf&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/k5HPRzcYG7zvnhFuGrTpUg57pQXrdvMdPO7OApzj.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -6770,7 +6650,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:46+00:00"
+                "updatedAt": "2026-12-03T06:15:43+00:00"
             }
         },
         {
@@ -6786,7 +6666,7 @@
                 "price": 279900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 5 unidades — precios desde 279900.00€ hasta 299900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/psxcmx9szob3vlwa0bg0v/ACjrgXJo6xQCi5ySAQpn9d0?rlkey=cjzbesiyczxv8manw7wrl1h9p&st=gb7jfqrg&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 5 unidades — precios desde 279900.00€ hasta 299900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/psxcmx9szob3vlwa0bg0v/ACjrgXJo6xQCi5ySAQpn9d0?rlkey=cjzbesiyczxv8manw7wrl1h9p&st=gb7jfqrg&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/8eE8FkX5fsSjQz1NSYRJMjkTh653VUpdag1Ztlfq.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -6927,7 +6807,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:48+00:00"
+                "updatedAt": "2026-12-03T06:15:44+00:00"
             }
         },
         {
@@ -6943,7 +6823,7 @@
                 "price": 314900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 3 unidades — precios desde 314900.00€ hasta 329900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/ll5zmnye6ez4b8ip5rgua/AFWdNHxwSa-3wbm0viCnsfA?rlkey=wsa9y6be834eltyegqvfpnyqd&st=saaijkpp&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 3 unidades — precios desde 314900.00€ hasta 329900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/ll5zmnye6ez4b8ip5rgua/AFWdNHxwSa-3wbm0viCnsfA?rlkey=wsa9y6be834eltyegqvfpnyqd&st=saaijkpp&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/udOcwLqt7La4KLspXWlqDbWsGU2iemxMbIjCun86.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -7056,7 +6936,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:50+00:00"
+                "updatedAt": "2026-12-03T06:15:46+00:00"
             }
         },
         {
@@ -7068,11 +6948,11 @@
                 "type": "Apartments",
                 "status": "Disponible",
                 "beds": 1,
-                "units": 1,
+                "units": 2,
                 "price": 168900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 1 unidades — precios desde 168900.00€ hasta 168900.00€. Dormitorios: 1. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/uvx2zvrx1etsbfwznio2l/AKck0F2nbsXYuQRlmfSN3WY?rlkey=py0u4i5rr7xfagt1le96oypbd&st=s1n2099k&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 2 unidades — precios desde 168900.00€ hasta 168900.00€. Dormitorios: 1. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/uvx2zvrx1etsbfwznio2l/AKck0F2nbsXYuQRlmfSN3WY?rlkey=py0u4i5rr7xfagt1le96oypbd&st=s1n2099k&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/JxeA2evQS8dY6oDZQiyhL7GsUwXJ52hwkffpPuIu.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -7197,7 +7077,7 @@
                         "floor": "",
                         "beds": 1,
                         "price": 168900,
-                        "status": "bloqueada"
+                        "status": "disponible"
                     },
                     {
                         "code": "4ºB",
@@ -7222,6 +7102,10 @@
                         {
                             "label": "Planta Solarium + Piscina.pdf.jpg",
                             "url": "https://api.propertyco.es/api/storage/plano-medidas/2355?v=4602cd0ccb"
+                        },
+                        {
+                            "label": "1ºA pdf.jpg",
+                            "url": "https://api.propertyco.es/api/storage/plano-medidas/3471?v=3a7d2647aa"
                         },
                         {
                             "label": "4ºD.jpg",
@@ -7301,353 +7185,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:52+00:00"
-            }
-        },
-        {
-            "id": "residencial-el-yado",
-            "data": {
-                "name": "RESIDENCIAL EL YADO",
-                "region": "Almería",
-                "location": "San Juan de Los Terreros",
-                "type": "Bungalows Maisonette, Villas",
-                "status": "Disponible",
-                "beds": 2,
-                "units": 7,
-                "price": 409900,
-                "address": "",
-                "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 7 unidades — precios desde 409900.00€ hasta 599900.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/5yiu5e3sdqysl54uglj3f/AGfj_B3zRfF7P4jcgaeDq3k?rlkey=cqfbmu9khmwgm8utj7adx2ulj&st=b93j20kh&dl=0",
-                "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/logo_1758452923.png",
-                "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
-                "promotorEmail": "hola@propertyandconsultingoffice.com",
-                "promotorPhone": "606 006 893",
-                "keyReady": false,
-                "unitList": [
-                    {
-                        "code": "N.14",
-                        "type": "Bungalows Maisonette",
-                        "floor": "TOP FLOOR",
-                        "beds": 2,
-                        "price": 1,
-                        "status": "vendida"
-                    },
-                    {
-                        "code": "N.11",
-                        "type": "Bungalows Maisonette",
-                        "floor": "G. FLOOR",
-                        "beds": 2,
-                        "price": 356900,
-                        "status": "vendida"
-                    },
-                    {
-                        "code": "N.12",
-                        "type": "Bungalows Maisonette",
-                        "floor": "G. FLOOR",
-                        "beds": 2,
-                        "price": 386000,
-                        "status": "vendida"
-                    },
-                    {
-                        "code": "N.18",
-                        "type": "Bungalows Maisonette",
-                        "floor": "TOP FLOOR",
-                        "beds": 2,
-                        "price": 397000,
-                        "status": "vendida"
-                    },
-                    {
-                        "code": "N.15",
-                        "type": "Bungalows Maisonette",
-                        "floor": "G. FLOOR",
-                        "beds": 2,
-                        "price": 409900,
-                        "status": "disponible"
-                    },
-                    {
-                        "code": "N.16",
-                        "type": "Bungalows Maisonette",
-                        "floor": "G. FLOOR",
-                        "beds": 2,
-                        "price": 419900,
-                        "status": "disponible"
-                    },
-                    {
-                        "code": "N.10",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 455484.59,
-                        "status": "vendida"
-                    },
-                    {
-                        "code": "N.17",
-                        "type": "Bungalows Maisonette",
-                        "floor": "TOP FLOOR",
-                        "beds": 2,
-                        "price": 477900,
-                        "status": "disponible"
-                    },
-                    {
-                        "code": "N.8",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 479000,
-                        "status": "vendida"
-                    },
-                    {
-                        "code": "N.6",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 517000,
-                        "status": "vendida"
-                    },
-                    {
-                        "code": "N.2",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 519000,
-                        "status": "vendida"
-                    },
-                    {
-                        "code": "N.5",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 545900,
-                        "status": "vendida"
-                    },
-                    {
-                        "code": "N.1",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 549900,
-                        "status": "vendida"
-                    },
-                    {
-                        "code": "N.9",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 555900,
-                        "status": "disponible"
-                    },
-                    {
-                        "code": "N.7",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 586900,
-                        "status": "disponible"
-                    },
-                    {
-                        "code": "N.4",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 599900,
-                        "status": "disponible"
-                    },
-                    {
-                        "code": "N.3",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 599900,
-                        "status": "disponible"
-                    }
-                ],
-                "media": {
-                    "fotos": [
-                        {
-                            "label": "1.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/foto/1_1793180561_ADKMrG.jpg"
-                        },
-                        {
-                            "label": "2.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/foto/2_1793180667_BlzHiM.jpg"
-                        },
-                        {
-                            "label": "3.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/foto/3_1793180675_KjnIB5.jpg"
-                        },
-                        {
-                            "label": "4.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/foto/4_1793180688_nk7deB.jpg"
-                        }
-                    ],
-                    "planos": [
-                        {
-                            "label": "VILLA 9.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/plano/villa-9_1773065411_EJ592m.pdf"
-                        },
-                        {
-                            "label": "APARTAMENTO 17.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/plano/apartamento-17_1775827866_CevZ9O.pdf"
-                        },
-                        {
-                            "label": "PARCELARIO.jpg",
-                            "url": "https://api.propertyco.es/api/storage/plano-medidas/1888?v=b82cd41f2b"
-                        },
-                        {
-                            "label": "VILLA 3.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/plano/villa-3_1780057617_GBwGWL.pdf"
-                        },
-                        {
-                            "label": "APARTAMENTO 15.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/plano/apartamento-15_1773065416_PiWG1P.pdf"
-                        },
-                        {
-                            "label": "APARTAMENTO 16.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/plano/apartamento-16_1773065417_xy9wey.pdf"
-                        },
-                        {
-                            "label": "VILLA 4.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/plano/villa-4_1773065426_KWFS9g.pdf"
-                        },
-                        {
-                            "label": "VILLA 6.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/plano/villa-6_1773065431_SwEATk.pdf"
-                        },
-                        {
-                            "label": "VILLA 7.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/plano/villa-7_1773065433_VqoKHh.pdf"
-                        },
-                        {
-                            "label": "PLANTA SOTANO.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/plano/planta-sotano_1773065445_izDxHg.pdf"
-                        }
-                    ],
-                    "renders": [
-                        {
-                            "label": "1.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/1_1773065350_3DFDRo.jpg"
-                        },
-                        {
-                            "label": "23_.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/23_1776864966_HJpwvu.jpg"
-                        },
-                        {
-                            "label": "10.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/10_1773065354_d07Qep.jpg"
-                        },
-                        {
-                            "label": "11.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/11_1773065356_24Mbnl.jpg"
-                        },
-                        {
-                            "label": "12.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/12_1773065359_3sEYw1.jpg"
-                        },
-                        {
-                            "label": "13.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/13_1773065362_Ya4GSq.jpg"
-                        },
-                        {
-                            "label": "16.jpeg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/16_1773065364_IQQq1l.jpeg"
-                        },
-                        {
-                            "label": "18.jpeg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/18_1773065366_HnwC5d.jpeg"
-                        },
-                        {
-                            "label": "19.jpeg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/19_1773065367_BQIUqV.jpeg"
-                        },
-                        {
-                            "label": "14.png",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/14_1773065370_bIdgQ5.png"
-                        },
-                        {
-                            "label": "17.jpeg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/17_1773065371_Ai4Df9.jpeg"
-                        },
-                        {
-                            "label": "2.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/2_1773065378_OgDm97.jpg"
-                        },
-                        {
-                            "label": "20.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/20_1773065380_xTRauc.jpg"
-                        },
-                        {
-                            "label": "21.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/21_1773065382_GbQmxE.jpg"
-                        },
-                        {
-                            "label": "22.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/22_1773065385_M28PZv.jpg"
-                        },
-                        {
-                            "label": "24.png",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/24_1773065390_tNk4pg.png"
-                        },
-                        {
-                            "label": "3.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/3_1773065392_XsFZlP.jpg"
-                        },
-                        {
-                            "label": "4.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/4_1773065395_TZMPCR.jpg"
-                        },
-                        {
-                            "label": "5.png",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/5_1773065398_BWoxDT.png"
-                        },
-                        {
-                            "label": "6.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/6_1773065400_AC1Gja.jpg"
-                        },
-                        {
-                            "label": "7.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/7_1773065403_bAz87R.jpg"
-                        },
-                        {
-                            "label": "8.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/8_1773065406_rDDS6R.jpg"
-                        },
-                        {
-                            "label": "9.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/9_1773065409_kPuRQY.jpg"
-                        },
-                        {
-                            "label": "15.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/render/15_1776853901_7nvzau.jpg"
-                        }
-                    ],
-                    "video": [],
-                    "dossier": [
-                        {
-                            "label": "dosier_yado.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/dossier/dosier-yado_1774853525_6IYNAB.pdf"
-                        },
-                        {
-                            "label": "Vista previa (foto's & plattegronden)",
-                            "url": "https://www.dropbox.com/scl/fo/5yiu5e3sdqysl54uglj3f/AGfj_B3zRfF7P4jcgaeDq3k?rlkey=cqfbmu9khmwgm8utj7adx2ulj&st=b93j20kh&dl=0"
-                        }
-                    ],
-                    "permisos": [],
-                    "calidades": [
-                        {
-                            "label": "EN - QUALITY LIST EL YADO.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/memoria/en-quality-list-el-yado_1773065446_PnqSQk.pdf"
-                        },
-                        {
-                            "label": "ES- MEMORIA DE CALIDADES EL YADO.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/memoria/es-memoria-de-calidades-el-yado_1773065448_2R8QYI.pdf"
-                        },
-                        {
-                            "label": "FR - MÉMOIRE DE QUALITÉ RESIDENCIAL EL YADO.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/90/memoria/fr-memoire-de-qualite-residencial-el-yado_1773065450_1bs1Fx.pdf"
-                        }
-                    ]
-                },
-                "updatedAt": "2026-12-02T06:15:54+00:00"
+                "updatedAt": "2026-12-03T06:15:48+00:00"
             }
         },
         {
@@ -7663,7 +7201,7 @@
                 "price": 369900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 4 unidades — precios desde 369900.00€ hasta 409900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/klbdqwy7aapjr5wkbopmp/ABf8kTQGznisOfdygIQK_sY?rlkey=lfdx6emm3pt9ljywxbz88w2wa&st=l94cudc6&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 4 unidades — precios desde 369900.00€ hasta 409900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/klbdqwy7aapjr5wkbopmp/ABf8kTQGznisOfdygIQK_sY?rlkey=lfdx6emm3pt9ljywxbz88w2wa&st=l94cudc6&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/logo_1752480406.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -7904,7 +7442,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:56+00:00"
+                "updatedAt": "2026-12-03T06:15:50+00:00"
             }
         },
         {
@@ -7920,7 +7458,7 @@
                 "price": 249000,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 31 unidades — precios desde 249000.00€ hasta 599000.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/ti09nxoa8bx62i6yw1b37/AIRbV2PFwtGFbLyy8exZHH0?rlkey=pbolnb52p9hjrqlpe6a6zz5di&st=8yulve0e&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 31 unidades — precios desde 249000.00€ hasta 599000.00€. Dormitorios: 2-3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/ti09nxoa8bx62i6yw1b37/AIRbV2PFwtGFbLyy8exZHH0?rlkey=pbolnb52p9hjrqlpe6a6zz5di&st=8yulve0e&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/logo_1747297717.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -8781,245 +8319,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:15:59+00:00"
-            }
-        },
-        {
-            "id": "capricho-3",
-            "data": {
-                "name": "CAPRICHO 3",
-                "region": "Murcia",
-                "location": "San Pedro del Pinatar",
-                "type": "Villas",
-                "status": "Disponible",
-                "beds": 3,
-                "units": 1,
-                "price": 484900,
-                "address": "",
-                "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 1 unidades — precios desde 484900.00€ hasta 484900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/35zsf81x88l1fh0zn4dxu/AIWOaZ6Vng1LRuo5lnjWkvQ?rlkey=zn6ow1pcud2jxtczfpx7ep6ni&st=lk4myqhh&dl=0",
-                "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/logo_1746794757.jpg",
-                "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
-                "promotorEmail": "hola@propertyandconsultingoffice.com",
-                "promotorPhone": "606 006 893",
-                "keyReady": false,
-                "unitList": [
-                    {
-                        "code": "2 (3B)",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 479900,
-                        "status": "vendida"
-                    },
-                    {
-                        "code": "1 (3C)",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 484900,
-                        "status": "disponible"
-                    },
-                    {
-                        "code": "3 (3A)",
-                        "type": "Villas",
-                        "floor": "",
-                        "beds": 3,
-                        "price": 514900,
-                        "status": "vendida"
-                    }
-                ],
-                "media": {
-                    "fotos": [
-                        {
-                            "label": "8.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/8_1784884678_HnKlTe.jpg"
-                        },
-                        {
-                            "label": "9.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/9_1784884679_hUG0Se.jpg"
-                        },
-                        {
-                            "label": "4.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/4_1784884680_dBUDeW.jpg"
-                        },
-                        {
-                            "label": "5.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/5_1784884680_OEYAXV.jpg"
-                        },
-                        {
-                            "label": "6.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/6_1784884681_9bJMRQ.jpg"
-                        },
-                        {
-                            "label": "7.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/7_1784884682_g2gKKj.jpg"
-                        },
-                        {
-                            "label": "33.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/33_1784884683_G34Qfv.jpg"
-                        },
-                        {
-                            "label": "34.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/34_1784884683_Pn3wgr.jpg"
-                        },
-                        {
-                            "label": "35.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/35_1784884684_LVr4Uo.jpg"
-                        },
-                        {
-                            "label": "36.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/36_1784884685_98Pfny.jpg"
-                        },
-                        {
-                            "label": "3.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/3_1784884686_qwDYRl.jpg"
-                        },
-                        {
-                            "label": "30.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/30_1784884687_JOS0IX.jpg"
-                        },
-                        {
-                            "label": "31.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/31_1784884687_YOnCFO.jpg"
-                        },
-                        {
-                            "label": "32.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/32_1784884688_jWLCeA.jpg"
-                        },
-                        {
-                            "label": "26.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/26_1784884689_Ccm2Pe.jpg"
-                        },
-                        {
-                            "label": "27.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/27_1784884690_KwCUtR.jpg"
-                        },
-                        {
-                            "label": "28.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/28_1784884690_rz3CE0.jpg"
-                        },
-                        {
-                            "label": "29.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/29_1784884691_TOkRvH.jpg"
-                        },
-                        {
-                            "label": "21.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/21_1784884692_Dj3V0u.jpg"
-                        },
-                        {
-                            "label": "22.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/22_1784884693_EzTlor.jpg"
-                        },
-                        {
-                            "label": "23.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/23_1784884694_Yfc8aV.jpg"
-                        },
-                        {
-                            "label": "24.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/24_1784884694_gQYWrX.jpg"
-                        },
-                        {
-                            "label": "2.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/2_1784884695_jqHhAo.jpg"
-                        },
-                        {
-                            "label": "19.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/19_1784884696_Bg1nXW.jpg"
-                        },
-                        {
-                            "label": "20.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/20_1784884697_RTCqE3.jpg"
-                        },
-                        {
-                            "label": "15.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/15_1784884698_AeVWA4.jpg"
-                        },
-                        {
-                            "label": "16.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/16_1784884698_zk2x0T.jpg"
-                        },
-                        {
-                            "label": "17.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/17_1784884699_gVgUUF.jpg"
-                        },
-                        {
-                            "label": "18.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/18_1784884700_Ilg9AE.jpg"
-                        },
-                        {
-                            "label": "11.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/11_1784884701_8tVhLj.jpg"
-                        },
-                        {
-                            "label": "12.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/12_1784884701_5xZOP2.jpg"
-                        },
-                        {
-                            "label": "13.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/13_1784884702_vDAtmR.jpg"
-                        },
-                        {
-                            "label": "14.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/14_1784884703_OAHOkI.jpg"
-                        },
-                        {
-                            "label": "1.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/1_1784884704_SOxyrD.jpg"
-                        },
-                        {
-                            "label": "10.jpg",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/foto/10_1784884704_flKFfE.jpg"
-                        }
-                    ],
-                    "planos": [
-                        {
-                            "label": "Plot..jpg",
-                            "url": "https://api.propertyco.es/api/storage/plano-medidas/513?v=44aad3e0dd"
-                        },
-                        {
-                            "label": "Vivienda 1.png",
-                            "url": "https://api.propertyco.es/api/storage/plano-medidas/2935?v=2493624ecd"
-                        },
-                        {
-                            "label": "viv3.png",
-                            "url": "https://api.propertyco.es/api/storage/plano-medidas/3001?v=99bf5c5103"
-                        }
-                    ],
-                    "renders": [
-                        {
-                            "label": "Tour 360",
-                            "url": "https://capricho.360studios.net/index.htm"
-                        }
-                    ],
-                    "video": [],
-                    "dossier": [
-                        {
-                            "label": "Dosier Capricho 3.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/dossier/dosier-capricho-3_1773064979_kegDdW.pdf"
-                        },
-                        {
-                            "label": "Vista previa (foto's & plattegronden)",
-                            "url": "https://www.dropbox.com/scl/fo/35zsf81x88l1fh0zn4dxu/AIWOaZ6Vng1LRuo5lnjWkvQ?rlkey=zn6ow1pcud2jxtczfpx7ep6ni&st=lk4myqhh&dl=0"
-                        }
-                    ],
-                    "permisos": [],
-                    "calidades": [
-                        {
-                            "label": "ES - Memoria de Calidades Capricho 3.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/memoria/es-memoria-de-calidades-capricho-3_1773064965_PdFC8A.pdf"
-                        },
-                        {
-                            "label": "FR - Mémoire de Qualité Capricho 3.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/memoria/fr-memoire-de-qualite-capricho-3_1773064967_PHJeD1.pdf"
-                        },
-                        {
-                            "label": "EN- Quality List Capricho 3.pdf",
-                            "url": "https://api.propertyco.es/api/storage/r2/promociones/70/memoria/en-quality-list-capricho-3_1773064969_7BUZnP.pdf"
-                        }
-                    ]
-                },
-                "updatedAt": "2026-12-02T06:16:01+00:00"
+                "updatedAt": "2026-12-03T06:15:52+00:00"
             }
         },
         {
@@ -9035,7 +8335,7 @@
                 "price": 344900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 1 unidades — precios desde 344900.00€ hasta 344900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/pv17getmp8m5vniwjeku7/APxmT-RlykU_B0h7v8e99j8?rlkey=g4zhjoxb6jd38nanlhynp26ve&st=pmfaecfk&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 1 unidades — precios desde 344900.00€ hasta 344900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/pv17getmp8m5vniwjeku7/APxmT-RlykU_B0h7v8e99j8?rlkey=g4zhjoxb6jd38nanlhynp26ve&st=pmfaecfk&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/logo_1747133099.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -9252,7 +8552,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:16:03+00:00"
+                "updatedAt": "2026-12-03T06:15:53+00:00"
             }
         },
         {
@@ -9268,7 +8568,7 @@
                 "price": 267000,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 9 unidades — precios desde 267000.00€ hasta 509000.00€. Dormitorios: 2-4. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/qemlzns9r5c04hm2ma2s8/AJLhGg-5nPrWoZiBOfJ8OPM?rlkey=cv8tvq3tk43fq2gpockopacyw&st=selal8ga&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 9 unidades — precios desde 267000.00€ hasta 509000.00€. Dormitorios: 2-4. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/qemlzns9r5c04hm2ma2s8/AJLhGg-5nPrWoZiBOfJ8OPM?rlkey=cv8tvq3tk43fq2gpockopacyw&st=selal8ga&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/logo_1747132303.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -9753,7 +9053,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:16:05+00:00"
+                "updatedAt": "2026-12-03T06:15:55+00:00"
             }
         },
         {
@@ -9769,7 +9069,7 @@
                 "price": 374900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 3 unidades — precios desde 374900.00€ hasta 424900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 3 unidades — precios desde 374900.00€ hasta 424900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/logo_1747133049.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -10006,7 +9306,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:16:07+00:00"
+                "updatedAt": "2026-12-03T06:15:57+00:00"
             }
         },
         {
@@ -10022,7 +9322,7 @@
                 "price": 245000,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 1 unidades — precios desde 245000.00€ hasta 245000.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/pd72kkxcziyp54c95zszv/h?rlkey=v863ronpie6biqdqdyk8zfbsd&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 1 unidades — precios desde 245000.00€ hasta 245000.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/pd72kkxcziyp54c95zszv/h?rlkey=v863ronpie6biqdqdyk8zfbsd&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1785144838_3%20copy.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -10223,7 +9523,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:16:09+00:00"
+                "updatedAt": "2026-12-03T06:15:58+00:00"
             }
         },
         {
@@ -10239,7 +9539,7 @@
                 "price": 435000,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 1 unidades — precios desde 435000.00€ hasta 435000.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/sh/l4y3a34n80rkhyg/AAAfjB5J5RGH8LDJwbv2FBt4a?dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 1 unidades — precios desde 435000.00€ hasta 435000.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/sh/l4y3a34n80rkhyg/AAAfjB5J5RGH8LDJwbv2FBt4a?dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1781253864_1.jpeg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -10376,7 +9676,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:16:12+00:00"
+                "updatedAt": "2026-12-03T06:16:00+00:00"
             }
         },
         {
@@ -10392,7 +9692,7 @@
                 "price": 419900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 1 unidades — precios desde 419900.00€ hasta 419900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 1 unidades — precios desde 419900.00€ hasta 419900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente).",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/1784884938_1.jpg",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -10713,7 +10013,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:16:13+00:00"
+                "updatedAt": "2026-12-03T06:16:02+00:00"
             }
         },
         {
@@ -10729,7 +10029,7 @@
                 "price": 419900,
                 "address": "",
                 "description": "",
-                "additionalInfo": "Disponibilidad al 02-12-2026: 1 unidades — precios desde 419900.00€ hasta 419900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/2r34t92zkl9hoicayiyy8/ABv94M3O-yW9dse3iOiCLXc?rlkey=3scevi16bs2xn3xessfsztjgr&st=a6nvk0jc&dl=0",
+                "additionalInfo": "Disponibilidad al 03-12-2026: 1 unidades — precios desde 419900.00€ hasta 419900.00€. Dormitorios: 3. Fuente: propertyco.es/agencias (sincronizado automáticamente). Foto's & plattegronden: https://www.dropbox.com/scl/fo/2r34t92zkl9hoicayiyy8/ABv94M3O-yW9dse3iOiCLXc?rlkey=3scevi16bs2xn3xessfsztjgr&st=a6nvk0jc&dl=0",
                 "coverImageUrl": "https://api.propertyco.es/api/storage/r2/logos/logo_1750151496.png",
                 "promotorName": "Property Y Consulting Office (Paco Albaladejo)",
                 "promotorEmail": "hola@propertyandconsultingoffice.com",
@@ -11107,7 +10407,7 @@
                         }
                     ]
                 },
-                "updatedAt": "2026-12-02T06:16:16+00:00"
+                "updatedAt": "2026-12-03T06:16:04+00:00"
             }
         }
     ],
